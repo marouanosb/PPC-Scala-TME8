@@ -10,7 +10,7 @@ compile
 run
 ```
 
-### 1. Run music
+### 2. Run music
 ```
 cd TME8
 sbt
